@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Unity_2022.3-20140B?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 2022.3">
-  <img src="https://img.shields.io/badge/C%23-20140B?style=for-the-badge" alt="C#">
-  <img src="https://img.shields.io/badge/Blender-20140B?style=for-the-badge&logo=blender&logoColor=E87D0D" alt="Blender">
-  <img src="https://img.shields.io/badge/Android-20140B?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
-  <img src="https://img.shields.io/badge/Status-In_development-D68434?style=for-the-badge" alt="Status: in development">
+  <img src="assets/badge-unity.svg" alt="Unity 2022.3">
+  <img src="assets/badge-csharp.svg" alt="C#">
+  <img src="assets/badge-blender.svg" alt="Blender">
+  <img src="assets/badge-android.svg" alt="Android">
+  <img src="assets/badge-status.svg" alt="Status: in development">
 </p>
 
 Hi, I'm Hanzla 👋 I'm making an open-world action game for Android, with sword fights, horse riding and a world where every season has its own region. Here is how it looks so far.
@@ -58,5 +58,8 @@ Hi, I'm Hanzla 👋 I'm making an open-world action game for Android, with sword
 ---
 
 <p align="center">
-  <sub>Viking model by CGenesis, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>The game's source and assets are not published here.</sub>
+  <sub>Viking model by CGenesis, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
+</p>
+<p align="center">
+  <sub>The game's source and assets are not published here.</sub>
 </p>
