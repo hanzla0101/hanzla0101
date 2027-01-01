@@ -12,6 +12,10 @@
 
 Hi, I'm Hanzla 👋 I'm making an open-world action game for Android, with sword fights, horse riding and a world where every season has its own region. Here is how it looks so far.
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/hanzlaabbas/"><img src="assets/badge-linkedin.svg" alt="Connect on LinkedIn"></a>
+</p>
+
 ## 🎮 The game
 
 <table>
